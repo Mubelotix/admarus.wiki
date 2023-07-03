@@ -1,0 +1,43 @@
+Thank you for your interest in Admarus! This page will help you compiling the project. All necessary command lines are provided for Linux users.
+
+First, you will need [Rust](https://www.rust-lang.org/) and [Trunk](https://trunkrs.dev/) to build the project.
+
+```bash
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+cargo install trunk
+```
+
+Let's now dig into Admarus.
+
+```
+git clone https://github.com/Mubelotix/admarus
+cd admarus
+```
+
+# Building the daemon
+
+The daemon runs your node in the peer-to-peer network. It provides an API for the web interface.
+It can be compiled with Cargo (already installed with Rust).
+
+```bash
+cd daemon
+cargo build    # Add a `--release` flag for better performances of the final program
+```
+
+Cargo will print the path to the program once compiled. If you want Cargo to run your program directly after building, you can the `run` command.
+
+```bash
+cargo run
+```
+
+You can pass command line options to Admarus even when running with cargo run, by passing them after a `--` separator.
+
+```bash
+cargo run -- --help    # Will run `admarusd --help`
+```
+
+# Building the web interface
+
+This step is optional since an online version is available at [TBD]. 
+
+TODO
