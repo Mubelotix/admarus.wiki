@@ -1,5 +1,12 @@
-We do not provide pre-built binaries yet.  
-See [this page](build-from-source) to build Admarus for source in order to get binaries.
+This page will help you setup your installation from Admarus binaries.
+There are two ways to get these Admarus binaries:
+
+- Downloading pre-built packages (unavailable yet), covered in this page
+- Building from source, covered in the [dedicated page](build-from-source)
+
+## Downloading pre-build packages
+
+Todo
 
 ## Installing the daemon
 
