@@ -25,7 +25,7 @@ StartLimitIntervalSec=300
 
 [Service]
 Type=simple
-User=unprivileged-user
+User=admarusd
 Environment=RUST_LOG=admarusd=debug,kamilata=warn
 ExecStart=/usr/local/bin/admarusd
 Restart=on-failure
@@ -34,6 +34,13 @@ RestartSec=1
 [Install]
 WantedBy=multi-user.target
 ```
+
+The avove service, runs admarusd as the user `admarusd`. It's not required so you could just remove the line, but here is how to create this user if you want to make things right:
+
+```bash
+sudo useradd admarusd
+```
+
 
 ## WebUI
 
