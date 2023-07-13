@@ -5,11 +5,18 @@ See [this page](build-from-source) to build Admarus for source in order to get b
 
 ## Daemon
 
+First, please move the `admarusd` binary somewhere appropriate.
+
+```bash
+# Place it next to ipfs
+sudo mv admarusd /usr/local/bin/admarusd
+```
+
 While it is possible to launch the daemon manually each time you need it, it is recommended to keep it running in the background. This will contribute to the network by making the documents you pinned with Kubo available for search. Since Admarus is written in Rust and takes advantage of libp2p's asynchronous architecture, it uses extremely little ressources when idle.
 
 There are many ways to run the daemon but let's cover using systemd. If you are not using systemd, then you are probably smart enough to figure this out on your own.
 
-```systemd
+```service
 [Unit]
 Description=Admarus Gateway daemon
 After=network.target
