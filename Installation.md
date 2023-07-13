@@ -1,5 +1,5 @@
 This page will help you setup Admarus binaries.
-There are two ways to get these Admarus binaries:
+There are two ways to get these binaries:
 
 - Downloading pre-built packages (unavailable yet), covered in this page
 - Building from source, covered in the [dedicated page](build-from-source)
