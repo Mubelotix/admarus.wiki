@@ -13,7 +13,7 @@ git clone https://github.com/Mubelotix/admarus
 cd admarus
 ```
 
-# Building the daemon
+## Building the daemon
 
 The daemon runs your node in the peer-to-peer network. It provides an API for the web interface.
 It can be compiled with Cargo (already installed with Rust).
@@ -35,7 +35,7 @@ You can pass command line options to Admarus even when running with cargo run, b
 cargo run -- --help    # Will run `admarusd --help`
 ```
 
-# Building the WebUI
+## Building the WebUI
 
 This step is optional since an online version is available at [admarus.net](https://admarus.net) both with HTTP and IPFS. 
 
@@ -52,3 +52,6 @@ cd webui
 trunk build    # Add a `--release` flag for better performances of the final program
 ```
 
+## Next Steps
+
+For next steps on how to use the programs you just built, see [this page](Installation).
