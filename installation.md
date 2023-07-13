@@ -17,6 +17,8 @@ While it is possible to launch the daemon manually each time you need it, it is 
 There are many ways to run the daemon but let's cover using systemd. If you are not using systemd, then you are probably smart enough to figure this out on your own.
 
 ```service
+# In /etc/systemd/system/admarusd.service
+
 [Unit]
 Description=Admarus Gateway daemon
 After=network.target
@@ -35,12 +37,19 @@ RestartSec=1
 WantedBy=multi-user.target
 ```
 
-The avove service, runs admarusd as the user `admarusd`. It's not required so you could just remove the line, but here is how to create this user if you want to make things right:
+The above service runs admarusd as the user `admarusd`. It's not required so you could just remove the line, but here is how to create this user if you want to make things right:
 
 ```bash
 sudo useradd admarusd
 ```
 
+Now, here is how to start and enable the service.
+
+```bash
+sudo systemctl daemon-reload
+sudo systemctl start admarusd
+sudo systemctl enable admarusd
+```
 
 ## WebUI
 
