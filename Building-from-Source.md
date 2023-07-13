@@ -1,10 +1,9 @@
 Thank you for your interest in Admarus! This page will help you compiling the project. All necessary command lines are provided for Linux users.
 
-First, you will need [Rust](https://www.rust-lang.org/) and [Trunk](https://trunkrs.dev/) to build the project.
+First, you will need [Rust](https://www.rust-lang.org/) to compile the code.
 
 ```bash
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-cargo install trunk
 ```
 
 Let's now dig into Admarus.
@@ -36,8 +35,20 @@ You can pass command line options to Admarus even when running with cargo run, b
 cargo run -- --help    # Will run `admarusd --help`
 ```
 
-# Building the web interface
+# Building the WebUI
 
-This step is optional since an online version is available at [TBD]. 
+This step is optional since an online version is available at [admarus.net](https://admarus.net) both with HTTP and IPFS. 
 
-TODO
+[Trunk](https://trunkrs.dev) is required for building the WebUI. It can be installed with Cargo (included in Rust).
+
+```bash
+cargo install trunk
+```
+
+Make sure to update Trunk if you already installed it a while ago.
+
+```bash
+cd webui
+trunk build    # Add a `--release` flag for better performances of the final program
+```
+
