@@ -1,4 +1,4 @@
-This page will help you setup your installation from Admarus binaries.
+This page will help you setup Admarus binaries.
 There are two ways to get these Admarus binaries:
 
 - Downloading pre-built packages (unavailable yet), covered in this page
