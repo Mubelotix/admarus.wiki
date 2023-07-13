@@ -1,9 +1,7 @@
-# Installation
-
 We do not provide pre-built binaries yet.  
 See [this page](build-from-source) to build Admarus for source in order to get binaries.
 
-## Daemon
+## Installing the daemon
 
 First, please move the `admarusd` binary somewhere appropriate.
 
@@ -51,7 +49,7 @@ sudo systemctl start admarusd
 sudo systemctl enable admarusd
 ```
 
-## WebUI
+## Installing the WebUI
 
 Installing the webui is entirely optional since an hosted version can be found at [admarus.net](https://admarus.net) both with HTTP and IPFS. Self-hosting a static version of the webui is generally not recommended to regular users. The online version is easier to use and provides updates automatically. However, power-users might want to directly control what they run.
 
@@ -70,3 +68,6 @@ Hosting using IPFS:
 ipfs add -r webui
 ```
 
+## Next Steps
+
+You should now be able to play with Admarus and play with the examples shown in the [Getting Started](getting-started) page.
