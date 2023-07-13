@@ -25,7 +25,7 @@ StartLimitIntervalSec=300
 
 [Service]
 Type=simple
-User=gateway
+User=unprivileged-user
 Environment=RUST_LOG=admarusd=debug,kamilata=warn
 ExecStart=/usr/local/bin/admarusd
 Restart=on-failure
