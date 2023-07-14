@@ -18,6 +18,12 @@ cd admarus
 The daemon runs your node in the peer-to-peer network. It provides an API for the web interface.
 It can be compiled with Cargo (already installed with Rust).
 
+You might need to install some libraries before compiling the daemon. On Debian-based distributions, you can install them with the following command.
+
+```bash
+sudo apt install pkg-config libssl-dev gcc
+```
+
 ```bash
 cd daemon
 cargo build    # Add a `--release` flag for better performances of the final program
