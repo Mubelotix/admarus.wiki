@@ -19,6 +19,29 @@ sudo mv admarusd /usr/local/bin/admarusd
 
 While it is possible to launch the daemon manually each time you need it, it is recommended to keep it running in the background. This will contribute to the network by making the documents you pinned with Kubo available for search. Since Admarus is written in Rust and takes advantage of libp2p's asynchronous architecture, it uses extremely little ressources when idle.
 
+### Port forwarding
+
+Admarus listens for other nodes on port `4002` (Kubo is on port `4001`).
+To be able to contribute search results to the network, please open this port.
+This must be done both with your OS-provided firewall and on your Internet router.
+Look for instructions given by your particular OS and ISP.
+Hole-punching will be supported in the future.
+
+*Note: Failure to open this port will not prevent you from using the Admarus network.*
+
+If you manage to get your computer reachable from the outside, you need to tell the daemon about the public addresses it can be reached from.
+When running the `admarusd` binary, add the `external-addrs` option for each address.
+
+```bash
+# Replace IPV6_ADDR and IPV6_ADDR with the corresponding values
+admarusd --external-addr=/ip4/IPV4_ADDR/tcp/4002 --external-addr=/ip6/IPV6_ADDR/tcp/4002
+
+# If you have a domain name
+admarusd --external-addr=/dns4/domain.tld/tcp/4002 --external-addr=/dns6/domain.tld/tcp/4002
+```
+
+### Running the daemon
+
 There are many ways to run the daemon but let's cover using systemd. If you are not using systemd, then you are probably smart enough to figure this out on your own.
 
 ```service
