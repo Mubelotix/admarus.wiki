@@ -4,9 +4,10 @@ There are two ways to get these binaries:
 - Downloading pre-built packages (unavailable yet), covered in this page
 - Building from source, covered in the [dedicated page](build-from-source)
 
-## Downloading pre-build packages
+## Downloading pre-built packages
 
-Todo
+You can download Admarus from [the release page](https://github.com/Mubelotix/admarus/releases).
+The published versions are expected to be more stable, but might lack new features.
 
 ## Installing the daemon
 
