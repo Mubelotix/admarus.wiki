@@ -18,7 +18,7 @@ First, please move the `admarusd` binary somewhere appropriate.
 sudo mv admarusd /usr/local/bin/admarusd
 ```
 
-While it is possible to launch the daemon manually each time you need it, it is recommended to keep it running in the background. This will contribute to the network by making the documents you pinned with Kubo available for search. Since Admarus is written in Rust and takes advantage of libp2p's asynchronous architecture, it uses extremely little ressources when idle.
+While it is possible to launch the daemon manually each time you need it, it is recommended to keep it running in the background. This will contribute to the network by making the documents you pinned with Kubo available for search. Since Admarus is written in Rust and takes advantage of libp2p's asynchronous architecture, it uses extremely small resources when idle.
 
 ### Port forwarding
 
