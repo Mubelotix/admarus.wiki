@@ -22,7 +22,7 @@ While it is possible to launch the daemon manually each time you need it, it is 
 
 ### Port forwarding
 
-Admarus listens for other nodes on port `4002` (Kubo is on port `4001`).
+Admarus listens for other nodes on TCP port `4002` (Kubo is on port `4001`).
 To be able to contribute search results to the network, please open this port.
 This must be done both with your OS-provided firewall and on your Internet router.
 Look for instructions given by your particular OS and ISP.
