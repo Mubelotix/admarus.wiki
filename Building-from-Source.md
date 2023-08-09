@@ -60,4 +60,4 @@ trunk build    # Add a `--release` flag for better performances of the final pro
 
 ## Next Steps
 
-For next steps on how to intall the programs you just built, see [the Installation page](Installation).
+For next steps on how to install the programs you just built, see [the Installation page](Installation).
