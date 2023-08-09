@@ -1,8 +1,4 @@
-See the [dedicated page](building-from-source) if you are looking to build from source.
-
-## Downloading pre-built packages
-
-You can download Admarus from [the release page](https://github.com/Mubelotix/admarus/releases).
+## Installing the daemon
 
 On Unix, you can install the daemon with this one-liner:
 
@@ -10,18 +6,17 @@ On Unix, you can install the daemon with this one-liner:
 curl -fsSL https://raw.githubusercontent.com/Mubelotix/admarus/master/install.sh | sh
 ```
 
-## Installing the daemon
-
-First, please move the `admarusd` binary somewhere appropriate.
+You can also obtain `admarusd` from [the release page](https://github.com/Mubelotix/admarus/releases) or [build it from source](building-from-source).
+In these cases, it is recommended to move it in `/usr/local/bin`.
 
 ```bash
 # Place it next to ipfs
 sudo mv admarusd /usr/local/bin/admarusd
 ```
 
-While it is possible to launch the daemon manually each time you need it, it is recommended to keep it running in the background. This will contribute to the network by making the documents you pinned with Kubo available for search. Since Admarus is written in Rust and takes advantage of libp2p's asynchronous architecture, it uses extremely small resources when idle.
+### Configuration
 
-### Port forwarding
+#### Port forwarding
 
 Admarus listens for other nodes on TCP port `4002` (Kubo is on port `4001`).
 To be able to contribute search results to the network, please open this port.
@@ -42,7 +37,9 @@ admarusd --external-addr=/ip4/IPV4_ADDR/tcp/4002 --external-addr=/ip6/IPV6_ADDR/
 admarusd --external-addr=/dns4/domain.tld/tcp/4002 --external-addr=/dns6/domain.tld/tcp/4002
 ```
 
-### Running the daemon
+#### Persistence
+
+It is recommended to keep the daemon running in the background. This will contribute to the network by making the documents you pinned with Kubo available for search. Since Admarus is written in Rust and takes advantage of libp2p's asynchronous architecture, it uses extremely small resources when idle.
 
 There are many ways to run the daemon but let's cover using systemd. If you are not using systemd, then you are probably smart enough to figure this out on your own.
 
@@ -83,7 +80,7 @@ sudo systemctl enable admarusd
 
 ## Installing the WebUI
 
-Installing the webui is entirely optional since an hosted version can be found at [admarus.net](https://admarus.net) both with HTTP and IPFS. Self-hosting a static version of the webui is generally not recommended to regular users. The online version is easier to use and provides updates automatically. However, power-users might want to directly control what they run.
+Installing the webui is entirely optional since an hosted version can be found at [admarus.net](https://admarus.net) both with HTTP and IPFS. Self-hosting a static version of the webui is unnecessary to regular users. The online version is easier to use and provides updates automatically. However, power-users might want to directly control what they run.
 
 Unlike Kubo, the Admarus daemon doesn't provide a local webui out of the box. The `webui` folder needs to be hosted locally. If you compiled from source, you may find this folder at `admarus/webui/dist`.
 
