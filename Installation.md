@@ -1,13 +1,14 @@
-This page will help you setup Admarus binaries.
-There are two ways to get these binaries:
-
-- Downloading pre-built packages (unavailable yet), covered in this page
-- Building from source, covered in the [dedicated page](build-from-source)
+See the [dedicated page](building-from-source) if you are looking to build from source.
 
 ## Downloading pre-built packages
 
 You can download Admarus from [the release page](https://github.com/Mubelotix/admarus/releases).
-The published versions are expected to be more stable, but might lack new features.
+
+On Unix, you can install the daemon with this one-liner:
+
+```
+curl -fsSL https://raw.githubusercontent.com/Mubelotix/admarus/master/install.sh | sh
+```
 
 ## Installing the daemon
 
