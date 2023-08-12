@@ -113,7 +113,7 @@ pizza + schema=Recipe
 
 leonardo + vinci + schema=Person
 
-5(never, gonna, give, you, up) + schema=MusicRecording
+5(never, gonna, give, down, rules) + schema=MusicRecording
 ```
 
 Documents can match multiple values for a single key.
