@@ -12,6 +12,7 @@ This page will guide you through using Admarus once you have it installed and ru
   - [Pages](#pages)
   - [Complete Websites](#complete-websites)
   - [Exotic Data](#exotic-data)
+  - [Performance](#performance)
 
 ## Searching
 
@@ -155,6 +156,8 @@ You can also restrict the pin to a folder scope.
 admarusd --dns-pins=en.wikipedia-on-ipfs.org/wiki
 ```
 
+There is no limit to how many domains you can pin.
+
 ### Exotic data
 
 Admarus is a search engine for the web. Only pages are indexed. Media content is not found directly, but from the pages embedding them.
@@ -162,3 +165,15 @@ Admarus is a search engine for the web. Only pages are indexed. Media content is
 Only HTML pages are currently supported, but support for MarkDown and PDF will be added in the future.
 
 Any other container data needs to be transcribed to a supported format in order to be indexed.
+
+### Performance
+
+Indexing takes place when you start the Admarus daemon.
+It will load all your pinned documents one by one, and store an index in RAM.
+The indexing process is slow and ressource-intensive.
+This is not a problem for regular users, indexing under a thousand documents.
+However, it must be considered if you are willing to contribute more to the network.
+
+An on-disk index can be enabled, allowing Admarus to recover previously indexed documents when started.
+It is much more efficient, requiring only 5kB of RAM per document.
+To use this feature, please [compile the daemon](building-from-source) with the `database-lmdb` feature.
