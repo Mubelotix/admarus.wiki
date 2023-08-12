@@ -25,21 +25,25 @@ Automatic search of plurals will be supported soon.
 
 ### Operators
 
-Admarus supports `AND`, `OR` and `NOT` operators. Operators must be uppercase or they will be considered as words. 
+Admarus supports `AND`, `OR` and `NOT` operators. Operators must be uppercase or they will be considered as words.
+
+`OR` is the default operator, used when none is specified.
 
 ```
-Bitcoin OR Filecoin
+bitcoin OR filecoin
+bitcoin filecoin
 
-Harry AND Potter
+harry AND potter
 
-Bitcoin AND NOT(crypto)
+bitcoin AND NOT(crypto)
 ```
 
 These operators have shorthand signs: `+` or `&` for `AND`, `/` or `|` for `OR`, and `!` for `NOT`.
 
 ```
-Bitcoin / Filecoin
-Bitcoin | Filecoin
+bitcoin / filecoin
+bitcoin | filecoin
+bitcoin filecoin
 
 Harry + Potter
 Harry & Potter
@@ -53,6 +57,7 @@ Brackets can be used to group complex expressions.
 bitcoin OR (hedera AND hashgraph)
 
 (harry AND potter) OR (mad AND max)
+(harry potter) OR (mad max)
 
 bitcoin AND (NOT(crypto) OR king)
 ```
