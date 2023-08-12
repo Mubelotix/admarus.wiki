@@ -35,7 +35,7 @@ Harry AND Potter
 Bitcoin AND NOT(crypto)
 ```
 
-These operators have shorthand signs: `+` or `&` for `AND`, `/` or `|` for `OR` and `!` for `NOT`.
+These operators have shorthand signs: `+` or `&` for `AND`, `/` or `|` for `OR`, and `!` for `NOT`.
 
 ```
 Bitcoin / Filecoin
@@ -47,7 +47,15 @@ Harry & Potter
 Bitcoin & !crypto
 ```
 
-Brackets can be used to group expressions.
+Brackets can be used to group complex expressions.
+
+```
+bitcoin OR (hedera AND hashgraph)
+
+(harry AND potter) OR (mad AND max)
+
+bitcoin AND (NOT(crypto) OR king)
+```
 
 ### Filters
 
