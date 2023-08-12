@@ -111,6 +111,8 @@ pizza + schema=Recipe
 
 1984 + schema=Book
 
+leonardo + vinci + schema=Person
+
 5(never, gonna, give, you, up) + schema=MusicRecording
 ```
 
