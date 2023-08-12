@@ -81,6 +81,7 @@ Admarus supports some key-value selectors.
 #### Language
 
 The `lang` filter allows selecting the language of documents.
+Casing of values is ignored.
 
 ```
 bitcoin + lang=en
@@ -94,6 +95,30 @@ This mechanism was found to be insufficient as autocompletion in many code edito
 As a result, many documents in different languages are still marked as english.
 That's why Admarus also implements automatic detection of the language (but only english is supported yet).
 The filter is still useful as it allows the query to be routed much more efficiently.
+
+#### Rich Content
+
+*Warning: this section is about a feature that's currently being implemented*
+
+Admarus supports schema.org structured data. Documents containing specific objects can be queried using the `schema` filter.
+
+```
+cat + schema=ImageObject
+
+harry + potter + schema=VideoObject
+
+pizza + schema=Recipe
+
+1984 + schema=Book
+
+5(never, gonna, give, you, up) + schema=MusicRecording
+```
+
+Documents can match multiple values for a single key.
+
+```
+fireworks + schema=ImageObject + schema=VideoObject
+```
 
 ## Publishing
 
