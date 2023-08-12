@@ -2,7 +2,7 @@
 
 This page will guide you through using Admarus once you have it installed and running. See [the installation page](installation) if needed. 
 
-## Table of Contents
+### Table of Contents
 
 * [Searching](#searching)
   - [Basics](#basics)
@@ -17,7 +17,37 @@ This page will guide you through using Admarus once you have it installed and ru
 
 ### Basics
 
+Admarus works well for latin languages.
+As of today, only english is officially supported.
+All words with more than 3 letters are indexed.
+Casing has no effect on search.
+Automatic search of plurals will be supported soon.
+
 ### Operators
+
+Admarus supports `AND`, `OR` and `NOT` operators. Operators must be uppercase or they will be considered as words. 
+
+```
+Bitcoin OR Filecoin
+
+Harry AND Potter
+
+Bitcoin AND NOT(crypto)
+```
+
+These operators have shorthand signs: `+` or `&` for `AND`, `/` or `|` for `OR` and `!` for `NOT`.
+
+```
+Bitcoin / Filecoin
+Bitcoin | Filecoin
+
+Harry + Potter
+Harry & Potter
+
+Bitcoin & !crypto
+```
+
+Brackets can be used to group expressions.
 
 ### Filters
 
