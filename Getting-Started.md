@@ -135,10 +135,10 @@ Standalone pages are usually not ranked very well.
 
 ### Complete Websites
 
-Instead of standalone pages, Admarus extends the Kubo API, allowing the pinning of domain names.
-Admarus will take care of keeping data up to date when the DNS record changes.
+Instead of standalone pages, Admarus allows adding whole websites.
+The daemon has the ability to keep track of DNS records for your domains and pin their data as they change.
 
-The main benefit is that Admarus will be able to format `ipns` urls from the domain names.
+The main benefit is that Admarus will know which page belongs to which domain. It will thus be able to format `ipns` urls from their domain names.
 This results in clearer search results and ranking benefits.
 
 Use the argument `dns-pins` when launching the daemon to ask Admarus to pin a domain.
