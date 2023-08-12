@@ -126,8 +126,39 @@ Note that Admarus automatically converts raw `img`, `video`, `picture` and `audi
 
 ## Publishing
 
-### Basics
+### Pages
+
+The Admarus daemon automatically indexes all pages pinned on your IPFS node.
+
+However, these pages can only be addressed by their cid using `ipfs`.
+Standalone pages are usually not ranked very well.
 
 ### Complete Websites
 
+Instead of standalone pages, Admarus extends the Kubo API, allowing the pinning of domain names.
+Admarus will take care of keeping data up to date when the DNS record changes.
+
+The main benefit is that Admarus will be able to format `ipns` urls from the domain names.
+This results in clearer search results and ranking benefits.
+
+Use the argument `dns-pins` when launching the daemon to ask Admarus to pin a domain.
+
+```bash
+# Example for ipfs.tech
+admarusd --dns-pins=ipfs.tech
+```
+
+You can also restrict the pin to a folder scope.
+
+```bash
+# Example to pin wikipedia articles only
+admarusd --dns-pins=en.wikipedia-on-ipfs.org/wiki
+```
+
 ### Exotic data
+
+Admarus is a search engine for the web. Only pages are indexed. Media content is not found directly, but from the pages embedding them.
+
+Only HTML pages are currently supported, but support for MarkDown and PDF will be added in the future.
+
+Any other container data needs to be transcribed to a supported format in order to be indexed.
