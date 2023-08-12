@@ -76,6 +76,25 @@ harry potter
 
 ### Filters
 
+Admarus supports some key-value selectors.
+
+#### Language
+
+The `lang` filter allows selecting the language of documents.
+
+```
+bitcoin + lang=en
+
+bitcoin + NOT(lang=zh)
+
+bitcoin + (lang=en / lang=fr)
+```
+
+This mechanism was found to be insufficient as autocompletion in many code editors add the english language by default.
+As a result, many documents in different languages are still marked as english.
+That's why Admarus also implements automatic detection of the language (but only english is supported yet).
+The filter is still useful as it allows the query to be routed much more efficiently.
+
 ## Publishing
 
 ### Basics
