@@ -57,9 +57,21 @@ Brackets can be used to group complex expressions.
 bitcoin OR (hedera AND hashgraph)
 
 (harry AND potter) OR (mad AND max)
-(harry potter) OR (mad max)
 
 bitcoin AND (NOT(crypto) OR king)
+```
+
+There is another uncommon operator, called `NAmong`, matching a document when at least `n` of the `k` inner expressions match.
+
+```
+2(harry, potter, gryffindor)
+
+2(harry, potter)
+harry AND potter
+
+1(harry, potter)
+harry OR potter
+harry potter
 ```
 
 ### Filters
