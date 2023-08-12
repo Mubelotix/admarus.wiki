@@ -120,6 +120,8 @@ Documents can match multiple values for a single key.
 fireworks + schema=ImageObject + schema=VideoObject
 ```
 
+Note that Admarus automatically converts raw `img`, `video`, `picture` and `audio` html elements into the corresponding schema.org types in order to improve compatibility.
+
 ## Publishing
 
 ### Basics
