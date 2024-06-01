@@ -1,6 +1,6 @@
 Welcome to the admarus wiki!
 
-* [Getting Started](getting-started)
+* [Getting Started](/)
 * [Searching](searching)
   - [Basics](searching#basics)
   - [Operators](searching#operators)
