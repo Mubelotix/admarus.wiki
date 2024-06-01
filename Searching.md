@@ -1,5 +1,3 @@
-# Searching
-
 ## Basics
 
 Admarus works well for latin languages.
