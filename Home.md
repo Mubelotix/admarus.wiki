@@ -1,6 +1,8 @@
 Welcome to the admarus wiki!
 
 * [Getting Started](https://github.com/Mubelotix/admarus/wiki)
+* [Building](building-from-source)
+* [Installing](installation)
 * [Searching](searching)
   - [Basics](searching#basics)
   - [Operators](searching#operators)
@@ -8,5 +10,3 @@ Welcome to the admarus wiki!
 * [Indexing](indexing)
   - [Pages](indexing#pages)
   - [Websites](indexing#complete-websites)
-* [Installation](installation)
-* [Building from Source](building-from-source)
