@@ -1,6 +1,6 @@
 Welcome to the admarus wiki!
 
-* [Getting Started](/)
+* [Getting Started](https://github.com/Mubelotix/admarus/wiki)
 * [Searching](searching)
   - [Basics](searching#basics)
   - [Operators](searching#operators)
